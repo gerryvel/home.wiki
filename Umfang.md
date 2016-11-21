@@ -5,6 +5,7 @@ Folgende Bereiche werden angesteuert:
 - Solaranlage mit Pumpe variabel über PWM
 - Pufferspeicher
 - Warmwasser, ein Bereich im Puffer (Kombipuffer)
+- Pelletförderung Saugsystem
 - Brunnenanlage (in Vorbereitung)
 Folgend die Funktionen:
 - Heizkreisregelung Witterungsgeführt
